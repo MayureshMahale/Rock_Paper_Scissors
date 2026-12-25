@@ -2,6 +2,9 @@
 
 A simple and interactive Rock Paper Scissors game developed to practice web development and game logic. The game is based on the classic hand game in which the player chooses Rock, Paper, or Scissors and competes against the computer.
 
+##Live demo
+https://mayureshmahale.github.io/Rock_Paper_Scissors/
+
 ## Features
 
 - Interactive Rock, Paper, and Scissors gameplay.
